@@ -1,0 +1,17 @@
+
+#Glyphcast client-side settings.
+[client]
+	#How closely a drawing must match a glyph to cast (0.0 - 1.0).
+	#Lower = more forgiving, higher = stricter. Below the threshold the spell fizzles.
+	#Range: 0.0 ~ 1.0
+	recognitionThreshold = 0.8
+	#How long the glowing trail takes to flare and fade after casting, in seconds.
+	#Range: 0.1 ~ 10.0
+	trailFadeSeconds = 1.0
+	#Multiplier for how far the floating hand moves per mouse movement.
+	#This is on top of your normal Minecraft mouse sensitivity.
+	#Range: 0.1 ~ 5.0
+	handSensitivity = 1.0
+	#Print the recognized glyph and its match score to chat on every cast (for testing).
+	debugRecognition = false
+

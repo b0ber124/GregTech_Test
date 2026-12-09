@@ -1,0 +1,25 @@
+filename = 'mana_jade-1.2.1-fix.jar'
+name = 'Mana Jade'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'mana_jade-1.2.1-fix.jar'
+
+[download]
+hash = '5683e8867965a9fc53c5e26abccc17bc1484caa5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8458006
+project-id = 1436065
+
+[[x-prismlauncher-dependencies]]
+addonId = '324717'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '225643'
+type = 'REQUIRED'

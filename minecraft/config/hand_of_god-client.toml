@@ -1,0 +1,222 @@
+
+[ceu]
+	#Onde está o sol visível. AUTO: Solas se o pack ativo do Oculus tiver 'solas' no nome, senão vanilla.
+	#Allowed Values: AUTO, VANILLA, SOLAS
+	modeloSol = "AUTO"
+	#Meia-largura angular (graus) do disco brilhante do sun.png vanilla: 7,5/100 -> 4,29.
+	#Range: 0.1 ~ 30.0
+	raioAngularVanilla = 4.29
+	#Raio angular (graus) do sol do Solas: borda em VoS^1024 = 0,4 -> 2,42; o núcleo saturado medido no jogo dá 2,25.
+	#Range: 0.1 ~ 30.0
+	raioAngularSolas = 2.25
+
+[efeitos]
+	#Tremor de tela: leve enquanto o sol desce até a mão, forte e curto no impacto.
+	tremor = true
+	#Multiplicador da intensidade do tremor.
+	#Range: 0.0 ~ 5.0
+	intensidadeTremor = 1.0
+	#Segundos de silêncio (sons do jogo abaixados, menos MASTER e os do mod) antes do estrondo. 0 = sem silêncio.
+	#Range: 0.0 ~ 3.0
+	silencio = 0.4
+	#Clarão branco-alaranjado na tela no impacto (some em ~0,6 s).
+	flash = true
+	#Quadros de cores invertidas logo no impacto (estilo anime).
+	inverter = true
+	#Quantos quadros ficam invertidos.
+	#Range: 1 ~ 10
+	quadrosInvertidos = 3
+	#Vinheta escura leve durante a noite enquanto o sol está na mão.
+	vinheta = true
+	#Zumbido grave do sol na mão e whoosh do arremesso.
+	zumbido = true
+	#Distorção gravitacional (lente) em volta do sol chegando e na mão. Sem shader: passada própria; Solas patcheado: no final do Solas; outro shader: desligada.
+	lente = true
+	#Multiplicador da força da lente.
+	#Range: 0.0 ~ 4.0
+	intensidadeLente = 1.0
+	#Sons próprios do mod (sintetizados). false = sons vanilla em camadas da rodada 4a.
+	sonsProprios = true
+	#Onda de choque no impacto: anel no chão com distorção, borda brilhante e poeira. Sem shader: passada própria; Solas patcheado: no final do Solas; outro shader: desligada.
+	onda = true
+	#Multiplicador da onda de choque (distorção, brilho e poeira).
+	#Range: 0.0 ~ 4.0
+	intensidadeOnda = 1.0
+	#Largura da borda da onda em blocos por raio da cratera (0,16 = 5 blocos no raio 32).
+	#Range: 0.02 ~ 1.0
+	larguraOnda = 0.16
+	#Multiplicador do brilho da cratera, das rachaduras e do rastro quando o sol renasce.
+	#Range: 0.0 ~ 4.0
+	intensidadeRenascer = 1.0
+	#Zumbido no ouvido (~3,5 kHz por ~3 s) e sons do jogo abafados depois do estrondo, para quem está a menos de ~40 blocos do impacto.
+	zumbidoOuvido = true
+	#Velocidade do som (blocos/s, licença poética) para o estrondo abafado de quem está longe do impacto.
+	#Range: 20.0 ~ 2000.0
+	velocidadeSom = 150.0
+
+[lua]
+	#Lente leve em volta da Lua chegando e na mão.
+	lente = true
+	#Força da lente da Lua (o sol usa 1).
+	#Range: 0.0 ~ 4.0
+	intensidadeLente = 0.35
+	#Onda de choque azul-branca no impacto da Lua.
+	onda = true
+	#Range: 0.0 ~ 4.0
+	intensidadeOnda = 1.0
+	#Brilho da cratera, das rachaduras e do rastro quando a Lua renasce.
+	#Range: 0.0 ~ 4.0
+	intensidadeRenascer = 1.0
+	#Quanto a noite escurece sem o luar (0 = nada, 1 = máximo).
+	#Range: 0.0 ~ 1.0
+	escuridao = 0.8
+	#Multiplicador do brilho das estrelas (e da Via Láctea no Solas) com a Lua fora do céu.
+	#Range: 1.0 ~ 6.0
+	estrelas = 2.5
+	#Vapor saindo da boca de quem segura a Lua.
+	vapor = true
+	#Sem efeito desde a rodada 6c (a Lua não solta partículas da troca até o arremesso).
+	particulas = true
+	#Clarão azul-branco no impacto da Lua.
+	flash = true
+	#Quadros invertidos puxados para o azul no impacto da Lua.
+	inverter = true
+	#Coro etéreo da Lua na mão e whoosh do arremesso.
+	zumbido = true
+	#ROXO: energia roxa cobrindo a Lua na descida, aura, mão brilhando, rastro e impacto roxos. AZUL: o visual prateado e azul-branco anterior.
+	#Allowed Values: ROXO, AZUL
+	paleta = "ROXO"
+	#Som do impacto da Lua (estrondo, zumbido no ouvido, onda de choque, e na chuva de fragmentos o despedaçar e as quedas). false = impacto da Lua sem som.
+	somImpacto = true
+
+[realidade]
+	#Neblina na borda da área reescrita, na cor do bioma novo (sem shader e com o Solas patcheado).
+	neblina = true
+	#Partículas leves no chão onde a onda da realidade passa.
+	particulas = true
+
+[tempo]
+	#Rastro no sol, na lua e nas estrelas com o tempo acelerado (e voltando), proporcional à velocidade.
+	rastro = true
+	#Relógio sutil no chão em volta do jogador enquanto ele acelera o tempo.
+	relogio = true
+	#Campo de visão abre um pouco com o tempo acelerado (proporcional à velocidade).
+	campoDeVisao = true
+	#Quanto o campo de visão abre no pico da velocidade (0,06 = 6%).
+	#Range: 0.0 ~ 0.3
+	campoDeVisaoAumento = 0.06
+	#Quanto a imagem fica dessaturada e sépia durante o rebobinar (0 = nada).
+	#Range: 0.0 ~ 1.0
+	sepia = 1.0
+	#Ondas de distorção concêntricas em volta do jogador durante o rebobinar.
+	ondas = true
+	#Tempo gravado e restante na tela enquanto o marcador está ativo.
+	hud = true
+
+[materia]
+	#Lado (blocos) dos fragmentos em que o corpo se desfaz (aumenta sozinho se passar do orçamento).
+	#Range: 0.02 ~ 1.0
+	tamanhoFragmento = 0.09
+	#Máximo de fragmentos por mob.
+	#Range: 50 ~ 20000
+	fragmentosPorMob = 1600
+	#Máximo de fragmentos somando todos os mobs de um estalo em área (cada um recebe a sua parte).
+	#Range: 200 ~ 200000
+	fragmentosTotal = 14000
+	#Força da turbulência (o pó espirala).
+	#Range: 0.0 ~ 5.0
+	turbulencia = 1.0
+	#Segundos mínimos de cada fragmento depois de se soltar (encolhe, fica cinza e some).
+	#Range: 0.5 ~ 20.0
+	vidaMin = 3.0
+	#Segundos máximos de cada fragmento depois de se soltar.
+	#Range: 0.5 ~ 20.0
+	vidaMax = 5.0
+	#O pó não atravessa o chão em que o mob estava.
+	colisaoChao = true
+	#Máximo de sons de pó tocando ao mesmo tempo (modo em área).
+	#Range: 1 ~ 32
+	vozes = 8
+
+[supervelocidade]
+	#Tom e velocidade dos sons do mundo durante a Supervelocidade (1 = normais). Sons do jogador e do mod ficam normais.
+	#Range: 0.25 ~ 1.0
+	tomSons = 0.6
+	#Quanto dos agudos dos sons do mundo passa durante a Supervelocidade (filtro passa-baixa; 1 = sem filtro).
+	#Range: 0.0 ~ 1.0
+	filtro = 0.18
+	#Força da dessaturação azulada e da vinheta na tela (0 = nada).
+	#Range: 0.0 ~ 1.0
+	cor = 1.0
+	#Rastro de fantasmas do jogador (visto de fora, em 3ª pessoa).
+	fantasmas = true
+	#Pulso de lente ao ligar e ao desligar.
+	pulso = true
+
+[telecinese]
+	#Segundos que os pedaços de um mob desmembrado ficam no chão (depois de soltos) até se dissolverem em energia.
+	#Range: 0.5 ~ 120.0
+	vidaPedacos = 8.0
+	#Pulsos de lente ao agarrar e na implosão.
+	lente = true
+
+[visaoTermica]
+	#Segundos que as metades de um mob cortado ficam no chão até escurecer e virar fumaça e cinza.
+	#Range: 1.0 ~ 120.0
+	vidaMetades = 10.0
+	#Marcas de queimado nas faces dos blocos atingidos pelo feixe.
+	marcas = true
+
+[void]
+	#Como a sombra escurece a superfície: AUTO (MULTIPLICAR sem shader, ALFA com shader), MULTIPLICAR (cor da superfície × fator) ou ALFA (camada preta translúcida).
+	#Allowed Values: AUTO, MULTIPLICAR, ALFA
+	mistura = "AUTO"
+	#Quanto a silhueta escurece a superfície (0 = nada, 1 = preto).
+	#Range: 0.0 ~ 1.0
+	intensidade = 0.82
+	#Intensidade do halo em volta da silhueta (superfície desbotada e clareada). 0 = sem halo.
+	#Range: 0.0 ~ 1.0
+	halo = 0.45
+	#Resolução da sombra assada em cada face de bloco (pixels por bloco).
+	#Range: 4 ~ 64
+	texelsPorBloco = 24
+	#Quadros em que o mob fica como silhueta preta antes de virar fumaça.
+	#Range: 1 ~ 10
+	quadrosSilhueta = 3
+	#Máximo de golpes tocando ao mesmo tempo (modo em área).
+	#Range: 1 ~ 16
+	vozes = 4
+	#Pulso leve de lente no instante do apagamento.
+	lente = true
+	#Clarão branco na tela e na luz da cena no instante do apagamento.
+	clarao = true
+
+[controles]
+	#No criativo, clicar no botão do meio mirando um bloco faz o pegar bloco do jogo em vez de abrir o menu de habilidades.
+	pickBlockNoCriativo = false
+	#Mostra a habilidade ou combinação ativa num canto da tela.
+	hud = true
+
+[painel]
+	#Habilidade escolhida no painel: poder:<chave> (nenhum, celeste, temporal, realidade, materia, telecinese, supervelocidade, visao_termica, void, eletrocinese) ou combinacao:<n> (0 = Velocista, 1..4 = as salvas).
+	selecao = "poder:visao_termica"
+	#Combinações salvas (até 4), cada uma "<poder>+<poder>".
+	combinacoes = []
+
+[desempenho]
+	#Perfil de desempenho deste jogador: LOW, MEDIUM, HIGH (valores originais) ou PERSONALIZADO (os fatores abaixo, mexidos à mão). Sons, tremor, lente, onda de choque, clarão e inversão não mudam.
+	#Allowed Values: LOW, MEDIUM, HIGH, PERSONALIZADO
+	perfil = "HIGH"
+	#Multiplicador da quantidade de partículas dos poderes.
+	#Range: 0.05 ~ 1.0
+	particulas = 1.0
+	#Multiplicador dos fragmentos (Manipulação da Matéria, Telecinese, Supervelocidade e a fumaça do Void): menos fragmentos, cada um maior.
+	#Range: 0.05 ~ 1.0
+	fragmentos = 1.0
+	#Multiplicador das metades cortadas pela Visão Térmica que ficam no chão ao mesmo tempo e do tempo que elas ficam.
+	#Range: 0.05 ~ 1.0
+	pedacos = 1.0
+	#Multiplicador da resolução da máscara e da sombra assada do Void.
+	#Range: 0.25 ~ 1.0
+	mascara = 1.0
+

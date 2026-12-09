@@ -1,0 +1,18 @@
+filename = 'Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar'
+name = "Oh The Trees You'll Grow"
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "Oh The Trees You'll Grow-Forge-1.20.1-1.7.4"
+
+[download]
+hash = '43b2a909525a0dc24a27ab60cd4abeee63a94d18'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9467818
+project-id = 962544

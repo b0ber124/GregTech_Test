@@ -1,0 +1,89 @@
+
+#Glyphcast server-side settings. In singleplayer these apply to your world too.
+[general]
+	#Allow spells to change the world: Fireball/Starfall explosions break blocks and start fires,
+	#Lightning starts fires, Freeze turns water into ice, Tunnel digs, Wall may replace grass/flowers.
+	#When false, spells still hurt mobs but leave blocks alone (Tunnel is disabled; Wall only fills empty air).
+	allowGriefing = true
+	#Minimum ticks between two casts by the same player (20 ticks = 1 second). Stops packet spam.
+	#Range: 0 ~ 1200
+	castCooldownTicks = 10
+
+#Turn individual spells on or off.
+[spells]
+	fireballEnabled = true
+	lightningEnabled = true
+	shieldEnabled = true
+	levitateEnabled = true
+	blinkEnabled = true
+	freezeEnabled = true
+	healEnabled = true
+	starfallEnabled = true
+	gustEnabled = true
+	wallEnabled = true
+	shockwaveEnabled = true
+	tunnelEnabled = true
+	growEnabled = true
+	lightEnabled = true
+	recallEnabled = true
+	summonEnabled = true
+
+#Player-made spells (Spell Tome > Create Spell). Players keep them on their own computer and bring them to every world and server; these limits are always enforced by the server.
+[customSpells]
+	#Allow players to cast their own custom spells here.
+	allowCustomSpells = true
+	#Allow players to share custom spells with other players (each one is asked to accept or decline).
+	allowSharing = true
+	#Highest Power a custom spell may use. Stronger spells still cast, reduced to this.
+	#Range: 1 ~ 10
+	maxPower = 10
+	#Largest Size/Radius (in blocks) a custom spell may use.
+	#Range: 1 ~ 16
+	maxRadius = 10
+	#Longest Duration (in seconds) a custom spell may use.
+	#Range: 1 ~ 60
+	maxDurationSeconds = 30
+	#Longest Range (in blocks) a custom spell may reach.
+	#Range: 4 ~ 64
+	maxRange = 48
+	#Allow custom spells to change the world: explosions break blocks, fire spreads, and the Transform, Mine,
+	#Drain and Place Lava effects work. Also needs general.allowGriefing. When off, explosions and fire still
+	#hurt mobs but leave blocks alone, and the block-changing effects are skipped.
+	allowDestructive = true
+	#Most summoned mobs one player may have at once (0 turns summoning off).
+	#Range: 0 ~ 64
+	maxSummonsPerPlayer = 8
+	#Most blocks one cast may place, transform, mine or drain.
+	#Range: 0 ~ 4096
+	maxBlocksPerCast = 256
+	#Strongest explosion a custom spell may make (TNT is 4).
+	#Range: 1 ~ 8
+	maxExplosionPower = 4
+	#Most projectiles one cast may fire (Multishot, Rain drops and Repeat all count).
+	#Range: 1 ~ 100
+	maxProjectilesPerCast = 30
+	#Allow 'permanent' block changes (placed / transformed blocks that stay) in singleplayer and LAN worlds.
+	permanentBlocksInSingleplayer = true
+	#Allow 'permanent' block changes on dedicated servers. When off, every block a custom spell changes
+	#goes back to how it was after blockRevertSeconds.
+	permanentBlocksOnServers = false
+	#How long temporary block changes last before they turn back, in seconds.
+	#Range: 1 ~ 3600
+	blockRevertSeconds = 30
+	#Only operators (and the host of a singleplayer / LAN world) may cast spells that change the weather or time.
+	weatherAndTimeOpOnly = true
+	#Let players' own uploaded sounds (cast / impact) be heard by other players. The file is sent to the server
+	#once and then to nearby players. When off, other players hear a default spell sound instead.
+	allowCustomSounds = true
+	#Largest custom sound file the server accepts and passes on, in kilobytes.
+	#Range: 16 ~ 1024
+	maxCustomSoundKB = 1024
+	#Mobs custom spells may not summon (registry ids, separated by commas). Modded ids work too, e.g. cataclysm:ignis.
+	blacklistMobs = "minecraft:wither, minecraft:ender_dragon, minecraft:warden"
+	#Blocks custom spells may not place or transform into (or out of).
+	blacklistBlocks = "minecraft:bedrock, minecraft:command_block, minecraft:chain_command_block, minecraft:repeating_command_block, minecraft:barrier, minecraft:structure_block, minecraft:end_portal_frame"
+	#Status effects custom spells may not apply.
+	blacklistEffects = ""
+	#Projectiles custom spells may not shoot.
+	blacklistProjectiles = ""
+

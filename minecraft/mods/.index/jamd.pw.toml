@@ -1,0 +1,21 @@
+filename = 'jamd-forge-3.4.2+mc1.20.1.jar'
+name = 'JAMD'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'JAMD Forge 3.4.2+mc1.20.1'
+
+[download]
+hash = '2e1ff93e61584bf16bf70451bae98ce04f14c9bf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4863428
+project-id = 422981
+
+[[x-prismlauncher-dependencies]]
+addonId = '870210'
+type = 'REQUIRED'

@@ -1,0 +1,590 @@
+
+[troca]
+	#Distância (blocos) em que o sol-entidade aparece na troca. É limitada a 60% da distância de visão.
+	#Range: 16.0 ~ 512.0
+	distancia = 96.0
+
+[puxada]
+	#Quanto a mira pode se afastar do sol (graus) para começar a puxar.
+	#Range: 1.0 ~ 45.0
+	anguloMaximo = 10.0
+	#Segundos segurando o botão até o sol se soltar do céu.
+	#Range: 0.1 ~ 10.0
+	tempoCarga = 1.5
+	#Segundos da viagem do céu até a mão.
+	#Range: 0.2 ~ 20.0
+	tempoViagem = 2.5
+	#Tamanho aparente na mão em relação ao tamanho aparente no céu.
+	#Range: 0.1 ~ 20.0
+	fatorTamanho = 4.0
+	#Distância (blocos) do olho até o sol enquanto ele é segurado.
+	#Range: 1.0 ~ 32.0
+	distanciaSegurar = 4.0
+	#Com o sol fora do céu, o servidor também considera noite (monstros nascem, zumbis não queimam).
+	noiteRealServidor = false
+	#Forma do sol fora do céu.
+	#Allowed Values: ESFERA, CUBO
+	formato = "ESFERA"
+
+[mola]
+	#Rigidez da mola que prende o sol à mira (por tick²). Maior = segue mais rápido.
+	#Range: 0.005 ~ 1.0
+	forca = 0.15
+	#Amortecimento (por tick). Menor = balança mais. Amortecimento crítico = 2·√forca.
+	#Range: 0.0 ~ 2.0
+	amortecimento = 0.45
+
+[arremesso]
+	#Impulso (blocos/s) na direção da mira ao soltar, somado à velocidade da mola.
+	#Range: 0.0 ~ 200.0
+	impulso = 30.0
+	#Velocidade mínima de saída (blocos/s): soltar parado ainda lança para a frente.
+	#Range: 0.0 ~ 200.0
+	velocidadeMinima = 20.0
+	#Gravidade no voo (blocos/s²). 0 = linha reta. A do jogo para itens é ~32.
+	#Range: 0.0 ~ 64.0
+	gravidade = 4.0
+	#Segundos de voo sem bater até explodir no ar.
+	#Range: 0.5 ~ 60.0
+	tempoMaximo = 8.0
+	#Distância (blocos) de voo sem bater até explodir no ar.
+	#Range: 8.0 ~ 4096.0
+	distanciaMaxima = 300.0
+	#Luz de tocha no chão durante o voo: DESLIGADA, REDUZIDA (a cada 0,5 s) ou NORMAL.
+	#Allowed Values: DESLIGADA, REDUZIDA, NORMAL
+	luzEmVoo = "REDUZIDA"
+
+[impacto]
+	#Raio (blocos) da cratera com fatorTamanho 4; escala junto com o tamanho do sol.
+	#Range: 1.0 ~ 64.0
+	raioCratera = 32.0
+	#DIRETO (no chunk, de uma vez, com reenvio do chunk) ou SETBLOCK (com limite por tick).
+	#Allowed Values: DIRETO, SETBLOCK
+	metodo = "DIRETO"
+	#Blocos por tick no método SETBLOCK.
+	#Range: 100 ~ 1000000
+	limitePorTick = 4000
+	#Bordas e fundo viram magma, obsidiana e basalto; a borda pega fogo.
+	derretida = true
+	#Teto de blocos voando (0 = nenhum). A quantidade cresce com a área da cratera: 120 no raio 12.
+	#Range: 0 ~ 2000
+	blocosVoando = 400
+	#Máximo de blocos voando criados por tick.
+	#Range: 1 ~ 500
+	blocosVoandoPorTick = 30
+	#Dano no centro do impacto (cai até 30% na borda do raio de dano, 1,6 × o raio da cratera).
+	#Range: 0.0 ~ 10000.0
+	dano = 60.0
+	#Quem arremessou não toma dano, fogo nem empurrão do impacto.
+	protegerArremessador = true
+	#Segundos de noite depois do impacto antes de o dia voltar.
+	#Range: 0.0 ~ 600.0
+	tempoNoite = 8.0
+
+[volta]
+	#CRATERA: o sol renasce da cratera (e sobe da mão no Shift) até o céu, com troca invisível ao contrário. FADE: reaparece no céu com fade.
+	#Allowed Values: CRATERA, FADE
+	retorno = "CRATERA"
+	#Segundos da subida até o céu (o dia volta junto, na mesma duração).
+	#Range: 1.0 ~ 30.0
+	tempoSubida = 5.0
+	#Segundos do centro da cratera brilhando antes de o sol sair dela.
+	#Range: 0.0 ~ 30.0
+	tempoBrilhoCratera = 2.5
+
+[lua]
+	#A Lua pode ser puxada (à noite, com a Lua visível; na Lua nova o gesto só faz um som de falha).
+	ligada = true
+	#Tamanho aparente da Lua na mão em relação ao do céu (a Lua vanilla já é ~1,8× maior que o sol).
+	#Range: 0.1 ~ 20.0
+	fatorTamanho = 2.5
+	#Raio (blocos) da cratera da Lua com fatorTamanho 4; escala junto com o tamanho.
+	#Range: 1.0 ~ 64.0
+	raioCratera = 38.0
+	#Dano no centro do impacto da Lua (os sobreviventes no raio congelam).
+	#Range: 0.0 ~ 10000.0
+	dano = 40.0
+	#Teto de blocos voando no impacto da Lua (pedra, basalto e gelo).
+	#Range: 0 ~ 2000
+	blocosVoando = 400
+	#Segundos depois do impacto até a Lua renascer da cratera.
+	#Range: 0.0 ~ 600.0
+	tempoNoite = 8.0
+	#Segundos da subida da Lua até o céu.
+	#Range: 1.0 ~ 30.0
+	tempoSubida = 5.0
+	#Segundos da cratera brilhando antes de a Lua sair dela.
+	#Range: 0.0 ~ 30.0
+	tempoBrilhoCratera = 2.5
+	#Multiplicador dos níveis da luz no chão com a Lua na mão (luz fria, mais fraca que a do sol).
+	#Range: 0.0 ~ 1.0
+	forcaLuz = 0.6
+	#O chão congela embaixo da Lua na mão (água vira gelo, neve fina por cima); desfeito depois.
+	congelar = true
+	#Raio (blocos) do chão congelado embaixo da Lua.
+	#Range: 1 ~ 16
+	raioCongelar = 5
+	#Máximo de blocos congelados ou desfeitos por tick.
+	#Range: 1 ~ 1000
+	congelarPorTick = 24
+	#Ticks de congelamento (efeito vanilla) dados aos sobreviventes do impacto da Lua.
+	#Range: 0 ~ 2000
+	ticksCongelamento = 300
+	#Bordas e fundo da cratera da Lua viram pedra, cascalho, gelo compactado e gelo azul.
+	crateraGelada = true
+	#CRATERA (uma cratera grande) ou FRAGMENTOS (a Lua se despedaça no ar perto do alvo e 20 a 40 fragmentos caem em volta dele).
+	#Allowed Values: CRATERA, FRAGMENTOS
+	impacto = "CRATERA"
+	#FRAGMENTOS: a que distância (blocos) do ponto onde a Lua bateria ela se despedaça.
+	#Range: 2.0 ~ 128.0
+	distanciaFragmentos = 24.0
+	#FRAGMENTOS: raio (blocos) da área em volta do alvo onde os fragmentos caem.
+	#Range: 2.0 ~ 96.0
+	areaFragmentos = 22.0
+	#FRAGMENTOS: raio médio (blocos) da cratera de cada fragmento.
+	#Range: 1.0 ~ 12.0
+	raioFragmento = 3.5
+	#FRAGMENTOS: dano no centro da cratera de cada fragmento (cai até 30% na borda do raio de dano).
+	#Range: 0.0 ~ 10000.0
+	danoFragmento = 14.0
+	#FRAGMENTOS: orçamento de blocos das crateras pequenas por tick (as que não cabem esperam o tick seguinte).
+	#Range: 200 ~ 100000
+	fragmentosBlocosPorTick = 2500
+
+[escuro]
+	#Duração (s) do escurecimento e do clarear.
+	#Range: 0.5 ~ 120.0
+	duracao = 6.0
+	#Quanto escurece: 1 = meia-noite, 0 = nada.
+	#Range: 0.0 ~ 1.0
+	escuridaoFinal = 1.0
+	#Segundos do fade do sol reaparecendo no céu quando ele volta.
+	#Range: 0.0 ~ 30.0
+	fadeSolVolta = 2.0
+
+[luz]
+	#Raio (blocos) da área iluminada no chão.
+	#Range: 4 ~ 64
+	raio = 24
+	#Distância entre os blocos de luz (grade alinhada ao mundo). Menor = mais blocos.
+	#Range: 1 ~ 8
+	espacamento = 3
+	#Range: 1 ~ 15
+	nivelCentro = 15
+	#Range: 1 ~ 15
+	nivelBorda = 4
+	#Máximo de blocos de luz colocados/trocados/removidos por tick.
+	#Range: 1 ~ 100000
+	limitePorTick = 256
+	#Só recalcula a luz quando o centro (arredondado à grade) anda mais que isso (blocos).
+	#Range: 0.0 ~ 16.0
+	distanciaMinima = 2.0
+	#PLATO (padrão, poucas trocas por movimento) ou GRADIENTE.
+	#Allowed Values: PLATO, GRADIENTE
+	perfil = "PLATO"
+	#Um bloco já aceso só troca de nível se a diferença passar disso (0 = sempre troca).
+	#Range: 0 ~ 4
+	toleranciaNivel = 1
+	#Acima dessa altura (blocos) do chão o sol não acende o chão; abaixo, quanto mais perto, mais forte.
+	#Range: 2.0 ~ 128.0
+	alturaMaxima = 24.0
+	#Remove toda a luz registrada quando o mundo é salvo e fechado.
+	limparAoFechar = true
+	#Remove a luz que sobrou no SavedData quando o mundo carrega.
+	limparAoCarregar = true
+
+[realidade]
+	#Manipulação da Realidade: com ela escolhida no menu, segurar a tecla dela (Y) com a mão vazia olhando para o chão; de novo desfaz.
+	ligada = true
+	#Raio (blocos) da área reescrita.
+	#Range: 8 ~ 128
+	raio = 64
+	#Velocidade da onda (blocos por segundo), na ida e na volta.
+	#Range: 4.0 ~ 400.0
+	velocidade = 40.0
+	#Segundos com a realidade reescrita antes de a onda voltar (o mesmo gesto desfaz antes).
+	#Range: 1.0 ~ 36000.0
+	duracao = 60.0
+	#A realidade reescrita fica para sempre (não volta sozinha nem ao reabrir o mundo).
+	permanente = false
+	#Orçamento de blocos escritos por tick pela onda (se não couber, a frente espera).
+	#Range: 200 ~ 200000
+	blocosPorTick = 6000
+	#Bioma de destino (id do Overworld, ex.: minecraft:desert) ou aleatorio (sorteado da lista abaixo).
+	bioma = "minecraft:desert"
+	#Biomas sorteados quando bioma = aleatorio.
+	aleatorios = ["minecraft:desert", "minecraft:badlands", "minecraft:snowy_plains", "minecraft:ice_spikes", "minecraft:mushroom_fields", "minecraft:jungle", "minecraft:swamp", "minecraft:cherry_grove"]
+	#Segundos segurando o botão (olhando para o chão) até a onda sair.
+	#Range: 0.2 ~ 10.0
+	tempoCarga = 1.0
+	#Inclinação mínima (graus para baixo) do olhar para o gesto.
+	#Range: 10.0 ~ 90.0
+	inclinacao = 45.0
+
+[tempo]
+	#Manipulação Temporal, acelerar: segurar a tecla H faz o dia passar rápido.
+	acelerar = true
+	#Segundos reais por dia de jogo na velocidade máxima da aceleração.
+	#Range: 0.25 ~ 600.0
+	segundosPorDia = 1.5
+	#Segundos segurando até chegar à velocidade máxima (curva quíntica, entrada e saída suaves).
+	#Range: 0.1 ~ 10.0
+	aceleracao = 1.5
+	#Segundos depois de soltar até o tempo voltar ao normal (curva quíntica; sempre a duração inteira, mesmo soltando cedo).
+	#Range: 0.1 ~ 10.0
+	desaceleracao = 1.5
+	#Teto do randomTickSpeed durante a aceleração (cresce com a velocidade a partir do valor do mundo; o valor original volta ao soltar).
+	#Range: 3 ~ 4096
+	tetoRandomTick = 900
+	#Fogo espalha e queima durante a aceleração (false = doFireTick desligado enquanto dura).
+	fogo = false
+	#Manipulação Temporal, voltar: a tecla G cria o marcador e, de novo, rebobina até ele (com um marcador ativo, morrer rebobina com qualquer poder escolhido).
+	voltar = true
+	#Raio (blocos) da bolha gravada em volta do jogador.
+	#Range: 8 ~ 128
+	raio = 48
+	#Segundos máximos gravados; depois o marcador anda junto (janela dos últimos segundos).
+	#Range: 5.0 ~ 600.0
+	segundos = 60.0
+	#Quantas vezes mais rápido o rebobinar toca a gravação de trás para frente.
+	#Range: 1.0 ~ 20.0
+	velocidade = 3.0
+	#Com um marcador ativo, a morte é cancelada (sem tela de morte nem itens no chão) e o rebobinar começa, com qualquer habilidade escolhida.
+	aoMorrer = true
+	#Teto de mudanças de bloco guardadas por marcador (acima disso as novas não são gravadas).
+	#Range: 10000 ~ 50000000
+	limiteBlocos = 2000000
+	#Mudanças de água, lava e fogo espalhando gravadas por tick (o resto não é gravado).
+	#Range: 0 ~ 1000000
+	limiteFluidosPorTick = 2000
+	#Blocos repostos por tick durante o rebobinar (se não couber, o rebobinar espera).
+	#Range: 200 ~ 1000000
+	blocosPorTick = 8000
+	#Segundos entre os retratos completos (entidades, baús, jogador) usados na janela deslizante.
+	#Range: 1.0 ~ 60.0
+	quadroChave = 5.0
+
+[materia]
+	#Manipulação da Matéria: a tecla V com a mão vazia mirando um mob estala os dedos; Shift + V: em área.
+	ligada = true
+	#Alcance (blocos) da mira no mob.
+	#Range: 4.0 ~ 256.0
+	alcance = 64.0
+	#Raio (blocos) do modo em área.
+	#Range: 4 ~ 160
+	raioArea = 48
+	#Porcentagem dos mobs do raio atingidos no modo em área (sorteados).
+	#Range: 1 ~ 100
+	porcentagem = 50
+	#Jogadores podem ser alvo (morrem e se desfazem).
+	jogadores = false
+	#Tipos que nunca são alvo (ids). Mobs de várias partes ficam de fora sempre.
+	exclusao = ["minecraft:ender_dragon", "minecraft:wither"]
+	#Segundos entre o estalo e o começo da desintegração (silêncio leve).
+	#Range: 0.0 ~ 10.0
+	pausa = 1.0
+	#No modo em área, os mobs começam a se desfazer espalhados nesses segundos.
+	#Range: 0.0 ~ 20.0
+	espalhar = 2.0
+	#Os mobs desintegrados deixam os itens de quando morrem (sem experiência).
+	drops = false
+	#Para onde o vento leva o pó (graus: 0 = sul/+Z, 90 = oeste/-X, 180 = norte, 270 = leste).
+	#Range: 0.0 ~ 360.0
+	ventoDirecao = 90.0
+	#Velocidade do vento (blocos por segundo).
+	#Range: 0.0 ~ 20.0
+	ventoForca = 2.2
+	#Segundos que a frente de dissolução leva para atravessar o corpo.
+	#Range: 0.3 ~ 10.0
+	duracaoFrente = 2.5
+
+[supervelocidade]
+	#Supervelocidade (a tecla dela liga e desliga): o jogador se move normalmente e tudo em volta fica lento.
+	ligada = true
+	#Duração máxima (s) de cada uso.
+	#Range: 0.5 ~ 600.0
+	duracao = 120.0
+	#Recarga (s) depois de desligar.
+	#Range: 0.0 ~ 600.0
+	recarga = 10.0
+	#Velocidade do mundo dentro da bolha (0,2 = cinco vezes mais lento).
+	#Range: 0.02 ~ 0.9
+	velocidade = 0.2
+	#Raio (blocos) da bolha em volta do jogador.
+	#Range: 4 ~ 256
+	raio = 64
+	#Outros jogadores dentro da bolha também ficam lentos (andam mais devagar).
+	jogadores = false
+	#Reflexo: uma explosão perto de quem está com a Supervelocidade escolhida (e pronta) a liga sozinha, no mesmo tick.
+	reflexo = true
+	#Distância (blocos) da explosão até o jogador para o reflexo.
+	#Range: 1.0 ~ 64.0
+	distanciaReflexo = 8.0
+	#Teto do empurrão somado na volta (blocos por tick; um golpe comum dá 0,4).
+	#Range: 0.0 ~ 10.0
+	empurraoMaximo = 2.5
+
+[telecinese]
+	#Telecinese: segurar a tecla Z mirando um mob agarra; soltar arremessa (ou larga, com o mouse parado). Segurando: botão esquerdo implode, botão direito desmembra.
+	ligada = true
+	#Alcance (blocos) da mira no mob.
+	#Range: 4.0 ~ 128.0
+	alcance = 32.0
+	#Jogadores podem ser agarrados.
+	jogadores = false
+	#Maior medida (largura ou altura, blocos) de um mob que pode ser agarrado. A lista de exclusão é a da Manipulação da Matéria.
+	#Range: 0.3 ~ 16.0
+	tamanhoMaximo = 3.0
+	#Distância mínima (blocos) do olho até o mob segurado (cresce com o tamanho do mob).
+	#Range: 1.0 ~ 32.0
+	distanciaMinima = 2.5
+	#Distância máxima (blocos) do olho até o mob segurado. Ele fica à distância em que foi agarrado, entre as duas.
+	#Range: 2.0 ~ 128.0
+	distanciaMaxima = 14.0
+	#Rigidez da mola que prende o mob à mira (por tick², como a do sol). Maior = segue mais rápido.
+	#Range: 0.005 ~ 1.0
+	forcaMola = 0.12
+	#Amortecimento da mola (por tick). Menor = balança mais.
+	#Range: 0.0 ~ 2.0
+	amortecimentoMola = 0.42
+	#Impulso (blocos/s) na direção da mira ao arremessar, somado à velocidade da mola.
+	#Range: 0.0 ~ 200.0
+	impulso = 30.0
+	#Velocidade máxima (blocos/s) do arremesso.
+	#Range: 1.0 ~ 400.0
+	velocidadeMaxima = 70.0
+	#Abaixo deste giro da mira (graus por tick, nos últimos 3 ticks) o mouse conta como parado: soltar só larga o mob.
+	#Range: 0.0 ~ 45.0
+	mouseParado = 1.5
+	#Dano por bloco/s acima do limiar, no mob arremessado e em quem ele atingir.
+	#Range: 0.0 ~ 10.0
+	dano = 0.5
+	#Velocidade (blocos/s) do choque abaixo da qual não há dano.
+	#Range: 0.0 ~ 100.0
+	limiarDano = 6.0
+	#Segundos da implosão (botão esquerdo) até o estouro.
+	#Range: 0.2 ~ 10.0
+	duracaoImplosao = 1.2
+	#O mob implodido deixa os itens de quando morre (sem experiência).
+	dropsImplosao = false
+	#O mob desmembrado deixa os itens de quando morre (sem experiência).
+	dropsDesmembrar = false
+
+[visaoTermica]
+	#Visão Térmica: segurar a tecla B carrega os olhos e liga dois feixes de calor enquanto ela estiver segurada.
+	ligada = true
+	#Alcance (blocos) do feixe.
+	#Range: 4.0 ~ 256.0
+	alcance = 64.0
+	#Segundos de carga (olhos brilhando) antes de os feixes ligarem.
+	#Range: 0.0 ~ 5.0
+	carga = 0.3
+	#Limite de uso contínuo (s); 0 = sem limite. Com limite, o feixe desliga sozinho e entra em recarga (contador na HUD).
+	#Range: 0.0 ~ 600.0
+	limiteUso = 0.0
+	#Recarga (s) depois de atingir o limite de uso.
+	#Range: 0.0 ~ 600.0
+	recarga = 5.0
+	#Segundos de feixe para destruir um bloco, pela dureza (pares dureza=segundos, interpolados). Bedrock e blocos indestrutíveis são imunes.
+	temposQuebra = ["0=0.05", "0.3=0.12", "0.5=0.3", "1.5=0.8", "3=1.2", "10=2.2", "50=4"]
+	#Multiplicador do tempo de quebra dos blocos inflamáveis (madeira, folhas, lã).
+	#Range: 0.01 ~ 10.0
+	fatorInflamaveis = 0.22
+	#Multiplicador geral dos tempos de quebra (1 = a tabela).
+	#Range: 0.05 ~ 20.0
+	escalaTempo = 1.0
+	#Blocos cortados pelo feixe deixam itens.
+	dropsBlocos = false
+	#Blocos inflamáveis na borda do corte podem pegar fogo.
+	fogo = true
+	#Chance (0..1) de fogo a cada bloco cortado ao lado de um bloco inflamável.
+	#Range: 0.0 ~ 1.0
+	chanceFogo = 0.25
+	#O feixe não corta blocos dentro de estruturas (vilas, templos...).
+	protegerEstruturas = false
+	#O mob é cortado ao meio quando o plano do feixe passa entre corteMin e corteMax da hitbox; fora disso só raspa (dano e fogo).
+	#Range: 0.0 ~ 0.5
+	corteMin = 0.15
+	#Ver corteMin.
+	#Range: 0.5 ~ 1.0
+	corteMax = 0.85
+	#Dano do feixe raspando um mob (ou um mob que não pode ser cortado).
+	#Range: 0.0 ~ 100.0
+	danoRaspao = 4.0
+	#Segundos de fogo no mob raspado.
+	#Range: 0 ~ 60
+	fogoRaspao = 4
+	#O mob cortado deixa os itens e a experiência de quando morre.
+	dropsMobs = true
+	#O feixe raspa outros jogadores (nunca os corta).
+	jogadores = false
+	#Luz pulsando no ponto de impacto (a mesma luz do sol, com orçamento e limpeza).
+	luz = true
+	#Árvores naturais cortadas no tronco tombam (a parte de cima cai inteira).
+	arvores = true
+	#Quando a árvore bate no chão: ASSENTAR (troncos deitados, folhas em partículas e algumas folhas soltas que decaem) ou QUEBRAR (tudo vira itens).
+	#Allowed Values: ASSENTAR, QUEBRAR
+	pousoArvore = "ASSENTAR"
+	#Para onde a árvore tomba: OPOSTA_JOGADOR ou VARREDURA (para onde o feixe estava varrendo).
+	#Allowed Values: OPOSTA_JOGADOR, VARREDURA
+	direcaoQueda = "OPOSTA_JOGADOR"
+	#Árvore com mais blocos que isto não tomba (só o corte).
+	#Range: 10 ~ 5000
+	maxBlocosArvore = 900
+
+[void]
+	#Void: a tecla N com a mão vazia mirando um mob o apaga num clarão e deixa a silhueta dele marcada nas superfícies atrás. Shift + N: todos os mobs num cone à frente, um depois do outro.
+	ligada = true
+	#Alcance (blocos) da mira no mob.
+	#Range: 4.0 ~ 128.0
+	alcance = 48.0
+	#Abertura (graus, total) do cone do modo em área.
+	#Range: 5.0 ~ 180.0
+	anguloArea = 60.0
+	#Alcance (blocos) do cone do modo em área.
+	#Range: 4.0 ~ 128.0
+	alcanceArea = 32.0
+	#Segundos entre um mob e o próximo no modo em área (do mais perto para o mais longe).
+	#Range: 0.0 ~ 2.0
+	intervaloArea = 0.1
+	#Jogadores podem ser alvo (morrem de verdade). A lista de exclusão é a da Manipulação da Matéria.
+	jogadores = false
+	#Até quantos blocos atrás do mob, na linha jogador -> mob, uma superfície faz a sombra ser projetada nessa linha (o clarão sai do jogador). Sem superfície: a direção sol -> mob.
+	#Range: 0.0 ~ 32.0
+	distanciaParede = 4.0
+	#Até onde (blocos, a partir do mob) a projeção procura onde cair.
+	#Range: 4.0 ~ 128.0
+	comprimentoMaximo = 48.0
+	#Elevação mínima (graus) do sol usada na projeção: com o sol mais baixo que isso a sombra é calculada com esta elevação (não fica infinita). Sol abaixo do horizonte: reto para baixo.
+	#Range: 1.0 ~ 45.0
+	elevacaoMinima = 8.0
+	#O mob apagado deixa os itens de quando morre (sem experiência).
+	drops = false
+	#Segundos (do jogo) até uma sombra sumir; 0 = permanente.
+	#Range: 0.0 ~ 1.0E7
+	tempo = 0.0
+	#Máximo de sombras no mundo (todas as dimensões). Passando disso as mais antigas somem.
+	#Range: 1 ~ 4096
+	limite = 256
+	#Resolução (pixels do lado maior) da máscara da silhueta.
+	#Range: 32 ~ 256
+	resolucao = 128
+
+[eletrocinese]
+	#Eletrocinese: com a mão vazia, olhando para o céu aberto, segurar a tecla J invoca a tempestade (rajada de raios convergindo até a mão) e deixa o jogador carregado: voo, arcos em volta, raios na mesma tecla, cadeia com Shift, golpe do céu e mergulho.
+	ligada = true
+	#Inclinação mínima (graus acima do horizonte) do olhar para puxar o raio.
+	#Range: 10.0 ~ 90.0
+	inclinacaoMinima = 45.0
+	#Segundos da invocação (rajada de raios caindo em volta, cada vez mais perto) até o último descer até a mão.
+	#Range: 0.3 ~ 5.0
+	carga = 1.5
+	#Alcance (blocos) do lançamento; mirando o nada, o raio vai até aqui e se dissipa.
+	#Range: 8.0 ~ 128.0
+	alcance = 64.0
+	#Raio em cadeia: quantos mobs além do primeiro ele atinge.
+	#Range: 0 ~ 32
+	saltos = 5
+	#Raio em cadeia: distância máxima (blocos) de um salto ao próximo mob.
+	#Range: 2.0 ~ 32.0
+	alcanceSalto = 8.0
+	#Segundos do estado carregado depois da invocação (contador na HUD).
+	#Range: 3.0 ~ 600.0
+	duracao = 30.0
+	#Raios por carga: cada raio lançado gasta uma parte; gastos todos, o estado carregado acaba.
+	#Range: 1 ~ 100
+	raiosPorCarga = 10
+	#Segundos entre dois raios lançados (e depois do fim da carga até poder invocar de novo).
+	#Range: 0.0 ~ 30.0
+	recarga = 0.3
+	#A invocação muda o clima do mundo para tempestade (o de antes volta quando a carga acaba, ao parar o servidor ou ao reabrir o mundo).
+	mudarClima = true
+	#Escurecimento do céu além do da tempestade (0 = nada, 1 = noite), enquanto a tempestade da Eletrocinese durar. Com o Solas usa o patch; sem shader, as cores do céu.
+	#Range: 0.0 ~ 1.0
+	escurecerCeu = 0.55
+	#Os raios naturais da tempestade invocada podem pôr fogo.
+	fogoRaiosNaturais = false
+	#Carregado: dano dos arcos que saem do corpo e encostam em mobs perto (0 = arcos não causam dano).
+	#Range: 0.0 ~ 1000.0
+	danoArco = 2.0
+	#Carregado: velocidade de voo (a do criativo é 0.05).
+	#Range: 0.01 ~ 0.5
+	velocidadeVoo = 0.09
+	#Segundos sem dano de queda depois que o estado carregado acaba.
+	#Range: 0.0 ~ 120.0
+	imunidadeQueda = 5.0
+	#Golpe do céu: lançar um raio no chão estando pelo menos esta altura (blocos) acima do alvo cai em área.
+	#Range: 2.0 ~ 256.0
+	alturaGolpe = 10.0
+	#Golpe do céu: raio (blocos) da área em que os mobs viram estátua.
+	#Range: 2.0 ~ 32.0
+	raioGolpe = 8.0
+	#Mergulho: raio (blocos) do golpe no impacto.
+	#Range: 2.0 ~ 32.0
+	raioMergulho = 12.0
+	#Mergulho: velocidade (blocos por tick) da descida.
+	#Range: 0.5 ~ 4.0
+	velocidadeMergulho = 1.8
+	#Jogadores podem ser atingidos (tomam dano, não viram estátua).
+	jogadores = true
+	#Dano do raio num jogador.
+	#Range: 0.0 ~ 1000.0
+	danoJogadores = 12.0
+	#Segundos (do jogo) até uma estátua carbonizada desmoronar sozinha; 0 = nunca.
+	#Range: 0.0 ~ 1.0E7
+	desmoronar = 0.0
+	#O mob atingido deixa os itens de quando morre (sem experiência).
+	drops = false
+	#As transformações do raio do jogo (creeper carregado, porco vira piglin zumbi, aldeão vira bruxa, coguvaca troca de cor) no lugar da estátua.
+	transformacoes = false
+	#Marca de queimadura ramificada (figura de Lichtenberg) no chão em volta do impacto. Conta no limite das marcas do Void e sai com /hog limpar_sombras.
+	marca = true
+	#Raio (blocos) da marca de queimadura.
+	#Range: 1.0 ~ 8.0
+	raioMarca = 3.5
+	#Raio (blocos) em que a grama vira terra grossa e as plantas queimam (0 = nada).
+	#Range: 0.0 ~ 6.0
+	raioTerra = 2.0
+	#Chance (0-1), por bloco queimado, de sobrar fogo em cima.
+	#Range: 0.0 ~ 1.0
+	fogo = 0.03
+	#Raio na água: raio (blocos) da área eletrificada.
+	#Range: 0.0 ~ 16.0
+	raioAgua = 5.0
+	#Raio na água: dano nos mobs dentro da água nessa área.
+	#Range: 0.0 ~ 1000.0
+	danoAgua = 8.0
+	#Luz azulada em volta da mão segurando o raio e o flash de luz na área do impacto (blocos de luz, com orçamento e limpeza).
+	luz = true
+	#Clarão de tela e no céu nos raios (cliente).
+	clarao = true
+
+[desempenho]
+	#Perfil de desempenho do que roda no servidor: LOW, MEDIUM, HIGH (valores originais) ou PERSONALIZADO (os fatores abaixo, mexidos à mão). Num servidor dedicado vale para todos; as partículas e os fragmentos seguem o perfil de cada jogador.
+	#Allowed Values: LOW, MEDIUM, HIGH, PERSONALIZADO
+	perfil = "HIGH"
+	#Tamanho da destruição: raio das crateras, das explosões e da transformação da Manipulação da Realidade (1 = original).
+	#Range: 0.25 ~ 1.0
+	destruicao = 1.0
+	#Trava o tamanho da destruição em 100%, seja qual for o perfil.
+	travarDestruicao = false
+	#Multiplicador dos blocos voando nos impactos.
+	#Range: 0.0 ~ 1.0
+	blocosVoando = 1.0
+	#Densidade dos blocos de luz (1 = original; menor = blocos mais espaçados).
+	#Range: 0.25 ~ 1.0
+	luz = 1.0
+	#Multiplicador dos orçamentos de blocos por tick (crateras, realidade, rebobinar, congelar, luz).
+	#Range: 0.1 ~ 1.0
+	orcamento = 1.0
+
+[progressao]
+	#Níveis de experiência para desbloquear cada poder no survival (sem acesso total).
+	#Range: 0 ~ 10000
+	custoDesbloqueio = 30
+	#No criativo, todos os poderes ficam disponíveis sem desbloquear.
+	criativoLiberaTudo = true
+	#Uso interno: versão dos valores padrão já aplicados a este arquivo.
+	#Range: 0 ~ 1000
+	versaoPadroes = 1
+

@@ -1,0 +1,18 @@
+filename = 'geckolib-forge-1.20.1-4.8.4.jar'
+name = 'wonderland.jar real one'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Geckolib'
+
+[download]
+hash = '50e1407869ef0e909e3bdda9328b8bd7db03fdc0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8552699
+project-id = 1634457
