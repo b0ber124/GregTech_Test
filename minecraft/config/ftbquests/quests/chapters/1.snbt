@@ -1,0 +1,206 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1"
+	group: ""
+	id: "26369314B850F19B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["База"]
+			id: "3D0B17A930AD42C3"
+			rewards: [{
+				id: "7708FEE322994363"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Это понадобится для начала развития"
+			tasks: [{
+				count: 10L
+				id: "6D87A8610A797413"
+				item: { Count: 10, id: "minecraft:cactus" }
+				type: "item"
+			}]
+			title: "Кактусы"
+			x: -10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D0B17A930AD42C3"]
+			id: "7656D3531659D763"
+			rewards: [{
+				id: "3C7EBF27492FABB3"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Песок для будущего"
+			tasks: [{
+				count: 15L
+				id: "314AA624AFF93069"
+				item: { Count: 15, id: "minecraft:sand" }
+				type: "item"
+			}]
+			title: "Писочек"
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7656D3531659D763"]
+			id: "7EF0D9E8B294BD79"
+			rewards: [{
+				id: "0561228F67AE8580"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "00E6731B41984893"
+				item: "minecraft:stick"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3D0B17A930AD42C3"
+				"7EF0D9E8B294BD79"
+				"7656D3531659D763"
+			]
+			description: [
+				"Для крафта надо в инвентаре выложить:"
+				""
+				""
+				"Кактус палка"
+				"песок песок"
+			]
+			id: "3673CC5E54146287"
+			rewards: [{
+				id: "02E488E3BDAC0A91"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Саженцы для прогресса"
+			tasks: [{
+				id: "61D297A6F7EB64AE"
+				item: "minecraft:oak_sapling"
+				type: "item"
+			}]
+			title: "Саженцы"
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3D0B17A930AD42C3"
+				"7EF0D9E8B294BD79"
+				"7656D3531659D763"
+			]
+			description: [
+				"Для крафта надо в инвентаре выложить:"
+				""
+				""
+				"Кактус кактус"
+				"песчаник песчаник"
+			]
+			id: "338A795C42A9F6CF"
+			rewards: [{
+				id: "30FC40CBB0823A31"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1F8E931ED1ADEB35"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3673CC5E54146287"]
+			id: "4F0568424B6D93EE"
+			tasks: [{
+				count: 20L
+				id: "2A46EDD6575E1A81"
+				item: { Count: 20, id: "minecraft:oak_planks" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4F0568424B6D93EE"]
+			id: "788A48106FE63BE7"
+			tasks: [{
+				id: "02E577175764C6CC"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4F0568424B6D93EE"]
+			id: "1933CE169CC13F9A"
+			tasks: [{
+				id: "712C1BEC6997E9E5"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4F0568424B6D93EE"]
+			id: "74A74F4C8F03B229"
+			tasks: [{
+				id: "69E80D3CF2D16568"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"788A48106FE63BE7"
+				"74A74F4C8F03B229"
+				"1933CE169CC13F9A"
+			]
+			id: "5BFC5AC45475C109"
+			rewards: [{
+				id: "27A80FF643D43D81"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 11L
+				id: "5C15BBB5D0274D82"
+				item: { Count: 11, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.5d
+		}
+	]
+	title: "1:НАЧАЛО"
+}

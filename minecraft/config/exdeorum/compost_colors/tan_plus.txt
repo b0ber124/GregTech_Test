@@ -1,0 +1,11 @@
+// Compost colors for tan_plus. You may add your own colors, change existing ones, or remove colors that aren't needed.
+apple_juice_bucket, #c2bca8
+cactus_juice_bucket, #aab59d
+chorus_juice_bucket, #b2a7bb
+dirty_water_bucket, #a0a4a1
+fan, #fff5ff
+glow_berry_juice_bucket, #c9c597
+melon_juice_bucket, #c2a1a2
+pumpkin_juice_bucket, #c0aea2
+purified_water_bucket, #9db5bc
+sweet_berry_juice_bucket, #ae9198
