@@ -1,0 +1,13 @@
+minecraft/mods/*.jar
+minecraft/resourcepacks/*.zip
+minecraft/shaderpacks/*.zip
+minecraft/saves/
+minecraft/logs/
+minecraft/crash-reports/
+minecraft/.fabric/
+minecraft/.mixin.out/
+minecraft/options.txt
+minecraft/servers.dat
+minecraft/usercache.json
+minecraft/usernamecache.json
+.LAUNCHER_TEMP/
