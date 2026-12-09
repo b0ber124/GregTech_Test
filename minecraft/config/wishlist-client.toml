@@ -1,0 +1,29 @@
+
+[hud]
+	#Show only missing materials in the Wishlist screen and HUD.
+	missingOnly = false
+	#Whether the Wishlist material HUD is enabled.
+	enabled = false
+	#Maximum number of material rows shown in the HUD. Use 'all' to show every row.
+	maxItems = "5"
+	#Wishlist HUD size in percent.
+	#Range: 1 ~ 200
+	scalePercent = 100
+	#Opacity of the black Wishlist HUD background, from 0 to 100 percent.
+	#Range: 0 ~ 100
+	backgroundOpacityPercent = 50
+	#Horizontal HUD position, 0 to 10000.
+	#Range: 0 ~ 10000
+	positionX = 0
+	#Vertical HUD position, 0 to 10000.
+	#Range: 0 ~ 10000
+	positionY = 0
+
+[highlight]
+	#Animate highlighted container materials.
+	animated = true
+
+[recipeExpansion]
+	#Enable detailed Wishlist recipe-expansion diagnostics in the game log.
+	debug = false
+

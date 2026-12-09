@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = C:/Users/WIN10PROx64/AppData/Roaming/ElyPrismLauncher/instances/GT_TSET/minecraft/saves/Новый мир (1)
+}
+
