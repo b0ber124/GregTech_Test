@@ -1,18 +1,18 @@
-filename = 'miningworld-1.2.jar'
-name = 'Extra Mining World'
-side = 'server'
+filename = 'lootbeams-1.20.1-1.2.6.jar'
+name = 'Loot Beams: Relooted!'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'miningworld-1.20.1-1.2'
+x-prismlauncher-version-number = 'lootbeams-1.20.1-1.2.6.jar'
 
 [download]
-hash = 'e2ce444c562db17978474db8bda7e10a2836d768'
+hash = '6b36aa6fb6adf19ce5c6c045e5cf0c292d28d505'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6930828
-project-id = 1329103
+file-id = 5548970
+project-id = 506757

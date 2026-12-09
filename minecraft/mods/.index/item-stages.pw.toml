@@ -1,18 +1,18 @@
-filename = 'hand_of_god-0.1.0.jar'
-name = 'HAND OF GOD'
-side = 'server'
+filename = 'ItemStages-Forge-1.20.1-8.0.3.jar'
+name = 'Item Stages'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'hand_of_god-0.1.0.jar'
+x-prismlauncher-version-number = 'ItemStages-Forge-1.20.1-8.0.3.jar'
 
 [download]
-hash = '258a30400c3a34c19a7d86e06bfc7dd74db8b974'
+hash = '806bfd896cb9af31016d26566406beb5859ff94b'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9436772
-project-id = 1783749
+file-id = 5214094
+project-id = 280316

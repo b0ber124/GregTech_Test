@@ -1,0 +1,29 @@
+filename = 'ExDeorumKJS-1.20.1-2001.1.0.1-Forge.jar'
+name = 'KubeJS Ex Deorum'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ExDeorumKJS-1.20.1-2001.1.0.1-Forge'
+
+[download]
+hash = 'c3e6975608e672d02547981cf4f5417d1335bfa5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9796019
+project-id = 1674108
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '901420'
+type = 'REQUIRED'

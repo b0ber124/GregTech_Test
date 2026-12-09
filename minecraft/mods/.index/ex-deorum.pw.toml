@@ -1,0 +1,25 @@
+filename = 'exdeorum-1.53.jar'
+name = 'Ex Deorum'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Ex Deorum 1.53'
+
+[download]
+hash = '33fd5a6d7de3ac582052124f85ba63d20ccdfe23'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8384482
+project-id = 901420
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '245211'
+type = 'OPTIONAL'

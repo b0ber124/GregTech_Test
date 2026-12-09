@@ -1,0 +1,25 @@
+filename = 'greate-0.0.82.jar'
+name = 'Greate'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '0.0.82'
+
+[download]
+hash = '2269a85d5414471e5f27d1933f6d64b6e68b2ec0234df74996376cd72b6e6c833e0afea3e7d080ae4e5a1e300b337b7315c259b8218b4de62c12551927853da4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8wDcQuht/versions/y4CcOIgn/greate-0.0.82.jar'
+
+[update.modrinth]
+mod-id = '8wDcQuht'
+version = 'y4CcOIgn'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7tG215v7'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

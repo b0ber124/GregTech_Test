@@ -1,0 +1,18 @@
+filename = 'wishlist-0.1.0.jar'
+name = 'Wishlist'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'wishlist-0.1.0+forge1.20.1'
+
+[download]
+hash = '1d29567058f0603cf2dfbdaee39c1d2c54c5d139'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9043055
+project-id = 1718743
