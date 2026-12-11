@@ -1,0 +1,45 @@
+filename = 'sophisticatedbackpacks-1.20.1-3.26.27.2293.jar'
+name = 'Sophisticated Backpacks'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.20.1-3.26.27.2293'
+
+[download]
+hash = '36f0ac4b20237f1e2fb5c5559f1cb2a528a45dc6e9e0a4ee8623ce1f435682083caff88cfdd223c11f2239c186a505f8d6b4ac7f35642aa48704f990a5a1abc8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TyCTlI4b/versions/WVSWWqHW/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar'
+
+[update.modrinth]
+mod-id = 'TyCTlI4b'
+version = 'WVSWWqHW'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'DMu0oBKf'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vRYk0bv7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BAscRYKm'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'b1fMg6sH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nmoqTijg'
+type = 'REQUIRED'

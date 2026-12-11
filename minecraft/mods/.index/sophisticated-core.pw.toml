@@ -1,0 +1,18 @@
+filename = 'sophisticatedcore-1.20.1-1.5.47.2523.jar'
+name = 'Sophisticated Core'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.20.1-1.5.47.2523'
+
+[download]
+hash = '92fbb2ba92749d7fdf5a8aa16e282da0389e2ea1eed4f792ddbfa580d35637b8b6d17efc9586443893c1cdb83ab5ccc11aeb543c5bb3d4d485660f3f7b572b8a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/nmoqTijg/versions/dhjpc9g6/sophisticatedcore-1.20.1-1.5.47.2523.jar'
+
+[update.modrinth]
+mod-id = 'nmoqTijg'
+version = 'dhjpc9g6'

@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:invar_hammer\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{},GT.Tool:{DefaultEnchantments:[],MaxDamage:383},HideFlags:2}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:iron_file\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{},GT.Tool:{DefaultEnchantments:[],MaxDamage:255},HideFlags:2}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:iron_screwdriver\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{},GT.Tool:{DefaultEnchantments:[],MaxDamage:255},HideFlags:2}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:iron_wrench\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{Mode:2b},GT.Tool:{DefaultEnchantments:[],MaxDamage:255},HideFlags:2}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:iron_saw\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{HarvestIce:1b},GT.Tool:{DefaultEnchantments:[],MaxDamage:255},HideFlags:2}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"gtceu:iron_wire_cutter\",tag:{Damage:0,DisallowContainerItem:0b,GT.Behaviours:{},GT.Tool:{DefaultEnchantments:[],MaxDamage:255},HideFlags:2}}"}
+]

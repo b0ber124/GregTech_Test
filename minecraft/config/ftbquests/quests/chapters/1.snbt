@@ -8,6 +8,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["780C40254A0C7610"]
 			description: ["База"]
 			id: "3D0B17A930AD42C3"
 			rewards: [{
@@ -143,7 +144,7 @@
 				}
 				type: "item"
 			}]
-			x: -8.0d
+			x: -9.0d
 			y: 3.5d
 		}
 		{
@@ -160,7 +161,7 @@
 				}
 				type: "item"
 			}]
-			x: -9.0d
+			x: -8.0d
 			y: 3.5d
 		}
 		{
@@ -181,17 +182,14 @@
 			y: 3.5d
 		}
 		{
-			dependencies: [
-				"788A48106FE63BE7"
-				"74A74F4C8F03B229"
-				"1933CE169CC13F9A"
-			]
+			dependencies: ["788A48106FE63BE7"]
 			id: "5BFC5AC45475C109"
 			rewards: [{
 				id: "27A80FF643D43D81"
 				type: "xp"
 				xp: 10
 			}]
+			subtitle: "булыжник можно скрафтить из 9 песчаника на верстаке"
 			tasks: [{
 				count: 11L
 				id: "5C15BBB5D0274D82"
@@ -200,6 +198,345 @@
 			}]
 			x: -9.0d
 			y: 4.5d
+		}
+		{
+			id: "780C40254A0C7610"
+			rewards: [
+				{
+					id: "222E681C5559868E"
+					item: "toughasnails:thermometer"
+					type: "item"
+				}
+				{
+					id: "764CB3A7B85AF4F7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					command: "/effect give @p toughasnails:climate_clemency 300 0 true "
+					icon: "toughasnails:thermometer"
+					id: "2C093D693178D711"
+					title: "живи"
+					type: "command"
+				}
+			]
+			subtitle: "Вы очнулись посреди пустыни. Кажется, что она бесконечна... А нет,не кажется"
+			tasks: [
+				{
+					id: "48BBC64A9C7F445F"
+					title: "\"Прочитано\""
+					type: "checkmark"
+				}
+				{
+					dimension: "minecraft:overworld"
+					icon: "minecraft:sand"
+					id: "5301980E87F27BA5"
+					title: "доброе утро"
+					type: "dimension"
+				}
+			]
+			title: "Пустыня"
+			x: -12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5BFC5AC45475C109"]
+			id: "586D66B4F485B65B"
+			rewards: [{
+				id: "41B6331F01B12EE6"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "71904AD3C493EF8F"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1933CE169CC13F9A"]
+			id: "678037E352696D78"
+			rewards: [{
+				id: "195107EC4E58C78F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "67DBA5756CB3AB75"
+				item: {
+					Count: 1
+					id: "minecraft:stone_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["74A74F4C8F03B229"]
+			id: "5959FDC10C4B0C22"
+			rewards: [{
+				id: "3121D6BC6755A41D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "12A322474316C899"
+				item: {
+					Count: 1
+					id: "minecraft:stone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"586D66B4F485B65B"
+				"5959FDC10C4B0C22"
+				"678037E352696D78"
+			]
+			id: "1DD0E97840DA7A00"
+			rewards: [{
+				id: "12162EB91BE32C3D"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "1677773D5AB0BD9B"
+				item: {
+					Count: 1
+					id: "mekanismtools:stone_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			can_repeat: true
+			id: "2AFE1CB627F6D13E"
+			repeat_cooldown: 300
+			rewards: [
+				{
+					id: "15B729829DE400F5"
+					item: {
+						Count: 1
+						id: "scannable:scanner"
+						tag: {
+							energy: 5000
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39EC83536CDD100C"
+					item: "scannable:common_ores_module"
+					type: "item"
+				}
+				{
+					id: "684C9987B537422C"
+					item: "scannable:rare_ores_module"
+					type: "item"
+				}
+				{
+					id: "451435FB3F275F09"
+					item: "scannable:range_module"
+					type: "item"
+				}
+			]
+			subtitle: "если разрядился или потеряли - можно взять новый"
+			tasks: [{
+				id: "1B5228F4F94D57DA"
+				title: "нужен?"
+				type: "checkmark"
+			}]
+			title: "Аварийный сканер"
+			x: -19.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F0568424B6D93EE"]
+			id: "6562D8A32132DF57"
+			rewards: [{
+				id: "023D1820DFC7DD70"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Сито для получения ресурсов (можно до 25 штук для ускорения) ТРЕБУЕТСЯ СЕТКА (MESH)"
+			tasks: [{
+				id: "7BA4A6FF81D260BA"
+				item: "exdeorum:oak_sieve"
+				type: "item"
+			}]
+			title: "Сито"
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0690AD594DFDBAA8"]
+			id: "24F7C6114E5DECE0"
+			rewards: [
+				{
+					id: "3038486E9BE1CBDD"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 5
+					id: "4ACED00C99451EB2"
+					item: "minecraft:apple"
+					type: "item"
+				}
+			]
+			subtitle: "Шелкопряды дают нить, если посадить их в листву дерева"
+			tasks: [{
+				count: 5L
+				id: "5266501A0466F4B0"
+				item: "exdeorum:silk_worm"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["24F7C6114E5DECE0"]
+			id: "4125540EF5C30985"
+			subtitle: "Нити для сетки (mesh)"
+			tasks: [{
+				count: 64L
+				id: "3978B581E8711C56"
+				item: { Count: 64, id: "minecraft:string" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4125540EF5C30985"]
+			id: "3556F64E83FE02B1"
+			subtitle: "сетка для просеивания"
+			tasks: [{
+				id: "37C1E4B86B8D8AE0"
+				item: "exdeorum:string_mesh"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5BFC5AC45475C109"]
+			id: "67D69FD151EDAE82"
+			rewards: [{
+				id: "4E660B334816C326"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "молот для дробления булыжника в гравий"
+			tasks: [{
+				id: "30C834AF1CD9C12E"
+				item: {
+					Count: 1
+					id: "exdeorum:stone_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["67D69FD151EDAE82"]
+			id: "6D419E157A0345A2"
+			rewards: [{
+				id: "599FF67C4F417961"
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "гравий для просеивания"
+			tasks: [{
+				count: 16L
+				id: "2F1AAABF98C6EBCE"
+				item: { Count: 16, id: "minecraft:gravel" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6D419E157A0345A2"
+				"3556F64E83FE02B1"
+				"6562D8A32132DF57"
+			]
+			id: "3095049C1DC924C1"
+			rewards: [{
+				id: "7EE02ACE372C16AF"
+				type: "xp"
+				xp: 75
+			}]
+			subtitle: "первое железо! ПОЗДРАВЛЯЮ!"
+			tasks: [{
+				id: "65A6F3C53D969B58"
+				item: "exdeorum:iron_ore_chunk"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3095049C1DC924C1"]
+			id: "00D883DA1FA88CB9"
+			subtitle: "ПЕРВЫЙ СЛИТОК! УРА!"
+			tasks: [{
+				id: "3D0813F27513E6F8"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F0568424B6D93EE"]
+			id: "0690AD594DFDBAA8"
+			rewards: [{
+				id: "716E5B935FD42E20"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "22A1955DEAA376BC"
+				item: {
+					Count: 1
+					id: "exdeorum:crook"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
 		}
 	]
 	title: "1:НАЧАЛО"

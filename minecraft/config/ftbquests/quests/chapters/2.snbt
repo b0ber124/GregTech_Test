@@ -1,0 +1,284 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2"
+	group: ""
+	id: "6F085C2A7DCB1CC6"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "307D5E0E5E3276DB"
+			rewards: [{
+				id: "2AF79A07CD28712C"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "6636501628CC71A7"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["307D5E0E5E3276DB"]
+			id: "5B015869EDC5F4F1"
+			rewards: [{
+				id: "7CF071DAA9BE5974"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2978B27FD721ED50"
+				item: {
+					Count: 1
+					id: "gtceu:iron_hammer"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							HarvestLevel: 2
+							MaxDamage: 255
+							ToolSpeed: 6.0f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Основной инструмент"
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["522ED7B7FC3B0CA9"]
+			id: "3FA3F7B9B79AABB2"
+			rewards: [{
+				id: "144345C9D97CBE3F"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "22691207AF2A5DA9"
+				item: {
+					Count: 1
+					id: "gtceu:iron_file"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 255
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Напильник"
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["19B23BB0569C4567"]
+			id: "46228BBCF4E7A7A6"
+			rewards: [{
+				id: "41BFFF4A8260A326"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "45DFB38CBBE6B3FB"
+				item: {
+					Count: 1
+					id: "gtceu:iron_screwdriver"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 255
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Отвертка"
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["307D5E0E5E3276DB"]
+			id: "18FBB37FC7715F8E"
+			rewards: [{
+				id: "4F809C4CE258087B"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2FC6D00891E6018E"
+				item: {
+					Count: 1
+					id: "gtceu:iron_mortar"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 255
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5B015869EDC5F4F1"
+				"522ED7B7FC3B0CA9"
+			]
+			id: "351BA1545E6E69F4"
+			rewards: [{
+				id: "0EFD498335AAFF09"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "086BFABAC3BDF563"
+				item: {
+					Count: 1
+					id: "gtceu:iron_wrench"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							Mode: 2b
+						}
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							HarvestLevel: 2
+							MaxDamage: 255
+							ToolSpeed: 6.0f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Ключик"
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3FA3F7B9B79AABB2"
+				"5B015869EDC5F4F1"
+				"522ED7B7FC3B0CA9"
+			]
+			id: "3705E165C6397315"
+			rewards: [{
+				id: "41DB6E32F156E1E2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2FAB0D661848E916"
+				item: {
+					Count: 1
+					id: "gtceu:iron_saw"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							HarvestIce: 1b
+						}
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 255
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Пилочка (не для ногтей)"
+			x: -6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"522ED7B7FC3B0CA9"
+				"19B23BB0569C4567"
+				"5B015869EDC5F4F1"
+				"46228BBCF4E7A7A6"
+				"3FA3F7B9B79AABB2"
+			]
+			id: "31DF03661DA8B891"
+			rewards: [{
+				id: "059210DF88A2AA63"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "4B884F68365660C1"
+				item: {
+					Count: 1
+					id: "gtceu:iron_wire_cutter"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 255
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Кусачки "
+			x: -3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5B015869EDC5F4F1"]
+			id: "522ED7B7FC3B0CA9"
+			rewards: [{
+				id: "294EDA7DF0EFAFC0"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "65BD43A0F7B46C44"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3FA3F7B9B79AABB2"]
+			id: "19B23BB0569C4567"
+			tasks: [{
+				id: "1CFE5E6B091DFFBB"
+				item: "gtceu:iron_rod"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+	]
+	title: "2: ПЕРВЫЕ ВЕЩИ ГРЕГА"
+}

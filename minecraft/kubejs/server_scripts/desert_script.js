@@ -66,4 +66,44 @@ ServerEvents.recipes(event => {
       `#minecraft:${wood}_stems`
     ]).damageIngredient('#forge:tools/saws')
   })
+
+  // 6. Булыжник из 9 песчаника
+  event.shaped('minecraft:cobblestone', [
+    'SSS',
+    'SSS',
+    'SSS'
+  ], {
+    S: 'minecraft:sandstone'
+  })
+
+  // 7. Замена крафта сжатых сит Ex Deorum
+  const sieveWoods = [
+    { name: 'oak', log: '#minecraft:oak_logs', slab: 'minecraft:oak_slab' },
+    { name: 'spruce', log: '#minecraft:spruce_logs', slab: 'minecraft:spruce_slab' },
+    { name: 'birch', log: '#minecraft:birch_logs', slab: 'minecraft:birch_slab' },
+    { name: 'jungle', log: '#minecraft:jungle_logs', slab: 'minecraft:jungle_slab' },
+    { name: 'acacia', log: '#minecraft:acacia_logs', slab: 'minecraft:acacia_slab' },
+    { name: 'dark_oak', log: '#minecraft:dark_oak_logs', slab: 'minecraft:dark_oak_slab' },
+    { name: 'mangrove', log: '#minecraft:mangrove_logs', slab: 'minecraft:mangrove_slab' },
+    { name: 'cherry', log: '#minecraft:cherry_logs', slab: 'minecraft:cherry_slab' },
+    { name: 'crimson', log: '#minecraft:crimson_stems', slab: 'minecraft:crimson_slab' },
+    { name: 'warped', log: '#minecraft:warped_stems', slab: 'minecraft:warped_slab' },
+    { name: 'bamboo', log: '#minecraft:bamboo_blocks', slab: 'minecraft:bamboo_slab' }
+  ]
+
+  sieveWoods.forEach(wood => {
+    const sieveId = `exdeorum:${wood.name}_compressed_sieve`
+
+    event.remove({ output: sieveId })
+
+    event.shaped(sieveId, [
+      'B B',
+      'BPB',
+      'S S'
+    ], {
+      B: wood.log,
+      P: wood.slab,
+      S: 'minecraft:stick'
+    })
+  })
 })
