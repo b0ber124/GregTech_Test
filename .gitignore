@@ -1,13 +1,38 @@
+# Архивы и тяжёлые файлы
+*.rar
+*.zip
+*.7z
+*.mrpack
+
+# Моды и библиотеки (тяжёлые .jar файлы)
 minecraft/mods/*.jar
-minecraft/resourcepacks/*.zip
-minecraft/shaderpacks/*.zip
-minecraft/saves/
+!minecraft/mods/*.txt
+
+# Логи и отчёты о вылетах
 minecraft/logs/
 minecraft/crash-reports/
-minecraft/.fabric/
-minecraft/.mixin.out/
-minecraft/options.txt
-minecraft/servers.dat
-minecraft/usercache.json
-minecraft/usernamecache.json
-.LAUNCHER_TEMP/
+
+# Сохранения миров и бэкапы
+minecraft/saves/
+minecraft/backups/
+minecraft/simplebackups/
+
+# Данные сканера руд GregTech и карты (JourneyMap / Xaero)
+minecraft/gtceu/prospection/
+minecraft/journeymap/
+minecraft/xaero/
+minecraft/XaeroWaypoints/
+minecraft/XaeroWorldMap/
+
+# Скриншоты, кэш, шейдеры и ресурспаки
+minecraft/screenshots/
+minecraft/shaderpacks/
+minecraft/resourcepacks/
+minecraft/.cache/
+minecraft/local/
+minecraft/patchouli_books/
+minecraft/essential/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
